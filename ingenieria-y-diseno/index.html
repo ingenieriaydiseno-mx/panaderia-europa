@@ -72,14 +72,14 @@ p { margin: 0; }
 .marca svg { width: 2.6rem; height: 2.6rem; flex: none; }
 .marca span { font: 600 1.35rem/1 var(--display); letter-spacing: .03em; text-transform: uppercase; }
 .marca small { display: block; font: 400 .68rem/1.3 var(--mono); letter-spacing: .12em; text-transform: uppercase; opacity: .7; margin-top: .2rem; }
-.nav { display: flex; gap: 1.75rem; align-items: center; }
-.nav a { text-decoration: none; font-size: .95rem; opacity: .85; }
+.nav { display: flex; gap: 1.4rem; align-items: center; }
+.nav a { text-decoration: none; font-size: .95rem; opacity: .85; white-space: nowrap; }
 .nav a:hover { opacity: 1; color: var(--naranja); }
 .nav .boton { opacity: 1; }
 .nav .boton:hover { color: var(--marino); }
 .menu-btn { display: none; background: none; border: 1px solid rgba(255,255,255,.25); color: inherit; border-radius: 4px; width: 2.75rem; height: 2.75rem; cursor: pointer; }
 .menu-btn svg { width: 1.3rem; height: 1.3rem; }
-@media (max-width: 860px) {
+@media (max-width: 1100px) {
   .menu-btn { display: inline-grid; place-items: center; }
   .nav { position: absolute; inset: 100% 0 auto 0; background: var(--marino); flex-direction: column; align-items: stretch; gap: 0; padding: .5rem clamp(1rem, 4vw, 2rem) 1.25rem; border-bottom: 1px solid rgba(255,255,255,.08); }
   .nav a { padding: .85rem 0; border-bottom: 1px solid rgba(255,255,255,.08); }
@@ -353,6 +353,18 @@ textarea { min-height: 8rem; resize: vertical; }
         </div>
       </article>
       <article class="servicio">
+        <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 10l14 14M16 6l8 8-6 6-8-8z"/><path d="M24 26l3 3M28 24l4-2M28 30l4 2M24 30v5"/><path d="M8 40h28"/></svg>
+        <div>
+          <h3>Soldadura TIG y MIG</h3>
+          <p>Soldadura para reparar y modificar moldes, troqueles y piezas de acero.</p>
+          <ul>
+            <li>Soldadura TIG</li>
+            <li>Soldadura MIG</li>
+            <li>Soldadura de precisión con microscopio</li>
+          </ul>
+        </div>
+      </article>
+      <article class="servicio">
         <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 4l16 9v18l-16 9-16-9V13z"/><path d="M6 13l16 9 16-9M22 22v18"/></svg>
         <div>
           <h3>Piezas especiales</h3>
@@ -568,7 +580,7 @@ textarea { min-height: 8rem; resize: vertical; }
         <figcaption><b>Electroerosionadora</b>Electroerosión por penetración · grabados y detalles finos en acero templado</figcaption>
       </figure>
     </div>
-    <h3 class="grupo">Máquinas convencionales y medición</h3>
+    <h3 class="grupo">Máquinas convencionales, soldadura y medición</h3>
     <div class="maquinas">
       <figure>
         <img src="img/fresadora-bridgeport.jpg" alt="Fresadora Bridgeport convencional con prensa en la mesa y lector digital de posición" width="1000" height="1777" loading="lazy">
@@ -581,6 +593,14 @@ textarea { min-height: 8rem; resize: vertical; }
       <figure>
         <img src="img/rectificadora-rockwell.jpg" alt="Rectificadora de superficies planas Rockwell/Delta con mesa magnética" width="1000" height="1335" loading="lazy">
         <figcaption><b>Rectificadora Rockwell/Delta</b>Rectificadora de superficies planas · acabado y medida final en placas e insertos</figcaption>
+      </figure>
+      <figure>
+        <img src="img/soldadora-tig-mig.jpg" alt="Soldadora multiproceso con antorcha, pinzas y carrete de alambre" width="1100" height="1100" loading="lazy">
+        <figcaption><b>Soldadora TIG/MIG</b>Reparación y modificación de moldes, troqueles y piezas</figcaption>
+      </figure>
+      <figure>
+        <img src="img/estacion-soldadura.jpg" alt="Estación de soldadura con cautín y aire caliente junto a un microscopio estereoscópico" width="1100" height="825" loading="lazy">
+        <figcaption><b>Estación de soldadura de precisión</b>Cautín, aire caliente y microscopio para trabajos finos</figcaption>
       </figure>
       <figure>
         <img src="img/instrumentos-medicion.jpg" alt="Alturímetro digital, indicadores de carátula, micrómetro de interiores y calibradores sobre una mesa" width="999" height="736" loading="lazy">
@@ -642,6 +662,7 @@ textarea { min-height: 8rem; resize: vertical; }
           <option>Diseño de troquel</option>
           <option>Manufactura CNC o convencional</option>
           <option>Grabado / electroerosión</option>
+          <option>Soldadura TIG / MIG</option>
           <option>Pieza especial</option>
           <option>Otro</option>
         </select>
