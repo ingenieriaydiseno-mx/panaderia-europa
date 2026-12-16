@@ -700,7 +700,7 @@ textarea { min-height: 8rem; resize: vertical; }
 <footer class="pie">
   <div class="envoltura">
     <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#logo"/></svg><span>Ingeniería y Diseño</span></a>
-    <p>Diseño y manufactura de moldes, troqueles y piezas especiales. © <span id="anio">2026</span></p>
+    <p>Diseño y manufactura de moldes, troqueles y piezas especiales. © <span id="anio">2027</span></p>
   </div>
 </footer>
 
@@ -710,7 +710,7 @@ const CONTACTO = {
   correo: 'iydnaranjo@gmail.com' // a este correo llegan las solicitudes del formulario
 };
 
-document.getElementById('anio').textContent = new Date().getFullYear();
+document.getElementById('anio').textContent = Math.max(2027, new Date().getFullYear());
 
 // Menú móvil
 const menuBtn = document.getElementById('menu-btn');
