@@ -83,5 +83,14 @@ servidor**. Para recibir los encargos de verdad hay que apuntar el `submit` de
 
 ## Publicación
 
-Es estático, así que sirve cualquier hosting. Para GitHub Pages:
-Settings → Pages → Deploy from a branch, y elegir la rama y la carpeta raíz.
+La página está en línea aquí:
+
+**https://ingenieriaydiseno-mx.github.io/panaderia-europa/**
+
+Se publica sola: el flujo `.github/workflows/pages.yml` se dispara en cada push a
+la rama `claude/bread-page-1qixg7` y despliega la carpeta tal cual, sin compilar.
+
+Ojo con la dirección: lleva el nombre de usuario de GitHub del momento. Al
+renombrar la cuenta, el repositorio redirige pero **la dirección de Pages no**,
+así que la página queda inaccesible en la dirección anterior y hay que avisar de
+la nueva a quien tenga el enlace guardado.
