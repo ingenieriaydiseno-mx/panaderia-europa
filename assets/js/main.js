@@ -102,24 +102,6 @@ const PANES = [
     foto: 'pan-panquesito-nutella.jpg'
   },
   {
-    id: 'panquesito-oreo',
-    nombre: 'Panquesito de Oreo',
-    etiqueta: null,
-    descripcion: 'Con galleta Oreo en la masa y más galleta encima.',
-    precio: 17,
-    peso: null,
-    foto: null
-  },
-  {
-    id: 'panquesito-nuez',
-    nombre: 'Panquesito de nuez',
-    etiqueta: null,
-    descripcion: 'Panquecito con nuez picada, de los que aguantan bien el café.',
-    precio: 17,
-    peso: null,
-    foto: null
-  },
-  {
     id: 'beso',
     nombre: 'Beso',
     etiqueta: null,
