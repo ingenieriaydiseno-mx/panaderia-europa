@@ -3,7 +3,7 @@
 Sitio web de una sola página para la panadería **El Europa** (desde 2022). No hay
 sucursal: todo se hornea por encargo. La especialidad son los **chocolatines** y los
 **croissants rellenos**: $20 la pieza sin relleno y $38 rellena (salvo jamón y queso
-a $25 y paleta Magnum a $45), además del pan dulce de diario y el de temporada.
+a $25 y paleta Magnum a $65), además del pan dulce de diario y el de temporada.
 
 Secciones: barra superior, menú fijo con buscador, portada, franja de ventajas,
 historia, catálogo, rellenos, proceso, blog, cómo pedir, formulario de encargo,
@@ -34,7 +34,7 @@ python3 -m http.server 8000
   cuando se encarga un croissant relleno (el pan lo activa con `rellenable: true`).
   Casi todos van incluidos en los $38 del croissant relleno; los que cuestan distinto llevan
   su propio campo `precio`, que sustituye al del pan al calcular el total (jamón y
-  queso $25, paleta Magnum $45).
+  queso $25, paleta Magnum $65).
 - **Pan, precios y descripciones**: array `PANES` al principio de `assets/js/main.js`.
   Un pan con varias versiones (la rosca por tamaño, el pan de muerto normal o relleno)
   lleva un array `variantes` en vez de `precio`; la tarjeta muestra todas y el

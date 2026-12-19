@@ -5,7 +5,7 @@
 const RELLENOS = [
   { id: 'jamon',     nombre: 'Jamón y queso',       tipo: 'salado', precio: 25, nota: 'El salado de la casa. Se hornea con el queso adentro.' },
   { id: 'turin',     nombre: 'Chocolate Turín',     tipo: 'dulce',  nota: 'Chocolate Turín derretido, generoso.' },
-  { id: 'magnum',    nombre: 'Paleta Magnum',       tipo: 'dulce',  precio: 45, nota: 'La paleta entera dentro del croissant.' },
+  { id: 'magnum',    nombre: 'Paleta Magnum',       tipo: 'dulce',  precio: 65, nota: 'La paleta entera dentro del croissant.' },
   { id: 'fresas',    nombre: 'Fresas con crema',    tipo: 'dulce',  nota: 'Fresa natural y crema batida, al momento.' },
   { id: 'frambuesa', nombre: 'Frambuesa con queso', tipo: 'dulce',  nota: 'Frambuesa y queso crema, dulce y ácido.' },
   { id: 'rojos',     nombre: 'Frutos rojos',        tipo: 'dulce',  nota: 'Mezcla de frutos rojos de temporada.' },
